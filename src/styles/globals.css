@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply bg-light text-dark transition-colors duration-300 dark:bg-dark dark:text-light;
+  }
+
+  ::selection {
+    @apply bg-primary-500/30 text-dark dark:text-light;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-white/70 dark:bg-dark-card/70 backdrop-blur-md border border-light-border dark:border-dark-border shadow-xl;
+  }
+}
